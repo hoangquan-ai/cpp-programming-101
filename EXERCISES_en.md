@@ -139,3 +139,35 @@ $$
 
 #### Exercise 20
 List all positive divisors of a positive integer `n`.
+
+## Section 3
+
+#### Exercise 21
+Calculate the sum of all divisors of a positive integer `n`.
+
+#### Exercise 22
+Calculate the product of all divisors of a positive integer `n`.
+
+#### Exercise 23
+Count the number of divisors of a positive integer `n`.
+
+#### Exercise 24
+List all odd divisors of a positive integer `n`.
+
+#### Exercise 25
+Calculate the sum of all even divisors of a positive integer `n`.
+
+#### Exercise 26
+Calculate the product of all odd divisors of a positive integer `n`.
+
+#### Exercise 27
+Count the number of even divisors of a positive integer `n`.
+
+#### Exercise 28
+Calculate the sum of all proper divisors of a positive integer `n`.
+
+#### Exercise 29
+Find the largest odd divisor of a positive integer `n`. For example, if `n = 100`, the largest odd divisor is `25`.
+
+#### Exercise 30
+Determine whether a positive integer `n` is a perfect number.
