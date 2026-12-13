@@ -72,6 +72,8 @@ $$
 T(x,n) = x^n
 $$
 
+## Section 2
+
 #### Exercise 11
 Calculate the sum:
 
