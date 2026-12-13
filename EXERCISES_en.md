@@ -71,3 +71,69 @@ Calculate the power:
 $$
 T(x,n) = x^n
 $$
+
+#### Exercise 11
+Calculate the sum:
+
+$$
+S(n) = 1 + 1 \cdot 2 + 1 \cdot 2 \cdot 3 + \cdots + 1 \cdot 2 \cdot 3 \cdots n
+$$
+
+#### Exercise 12
+Calculate the sum:
+
+$$
+S(n) = x + x^2 + x^3 + \cdots + x^n
+$$
+
+#### Exercise 13
+Calculate the sum:
+
+$$
+S(n) = x^2 + x^4 + \cdots + x^{2n}
+$$
+
+#### Exercise 14
+Calculate the sum:
+
+$$
+S(n) = x + x^3 + x^5 + \cdots + x^{2n+1}
+$$
+
+#### Exercise 15
+Calculate the sum:
+
+$$
+S(n) = 1 + \frac{1}{1+2} + \frac{1}{1+2+3} + \cdots + \frac{1}{1+2+3+\cdots+n}
+$$
+
+#### Exercise 16
+Calculate the sum:
+
+$$
+S(n) = x + \frac{x^2}{1+2} + \frac{x^3}{1+2+3} + \cdots + \frac{x^n}{1+2+3+\cdots+n}
+$$
+
+#### Exercise 17
+Calculate the sum:
+
+$$
+S(n) = x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots + \frac{x^n}{n!}
+$$
+
+#### Exercise 18
+Calculate the sum:
+
+$$
+S(n) = 1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \cdots + \frac{x^{2n}}{(2n)!}
+$$
+
+#### Exercise 19
+Calculate the sum:
+
+$$
+S(n) = 1 + x + \frac{x^3}{3!} + \frac{x^5}{5!} + \cdots + \frac{x^{2n+1}}{(2n+1)!}
+$$
+
+#### Exercise 20
+List all positive divisors of a positive integer `n`.
