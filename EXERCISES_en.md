@@ -171,3 +171,67 @@ Find the largest odd divisor of a positive integer `n`. For example, if `n = 100
 
 #### Exercise 30
 Determine whether a positive integer `n` is a perfect number.
+
+## Section 4
+
+#### Exercise 31
+Determine whether a positive integer `n` is a prime number.
+
+#### Exercise 32
+Determine whether a positive integer `n` is a perfect square.
+
+#### Exercise 33
+Calculate the following expression, which contains `n` square roots:
+
+$$
+S(n) = \underbrace{\sqrt{2+\sqrt{2+\cdots+\sqrt{2}}}}_{n\text{ square roots}}
+$$
+
+#### Exercise 34
+Calculate the following expression, which contains `n` square roots:
+
+$$
+S(n) = \sqrt{n+\sqrt{n-1+\sqrt{n-2+\cdots+\sqrt{2+\sqrt{1}}}}}
+$$
+
+#### Exercise 35
+Calculate the following expression, which contains `n` square roots:
+
+$$
+S(n) = \sqrt{n! + \sqrt{(n-1)! + \sqrt{(n-2)! + \cdots + \sqrt{2! + \sqrt{1!}}}}}
+$$
+
+#### Exercise 36
+Calculate the following expression, which contains `n - 1` roots:
+
+$$
+S(n) = \sqrt[n]{n + \sqrt[n-1]{n-1 + \cdots + \sqrt[3]{3 + \sqrt{2}}}}
+$$
+
+#### Exercise 37
+Calculate the following expression, which contains `n` roots:
+
+$$
+S(n) = \sqrt[n+1]{n + \sqrt[n]{n-1 + \cdots + \sqrt[3]{2 + \sqrt{1}}}}
+$$
+
+#### Exercise 38
+Calculate the following expression, which contains `n` roots:
+
+$$
+S(n) = \sqrt[n+1]{n! + \sqrt[n]{(n-1)! + \cdots + \sqrt[3]{2! + \sqrt{1!}}}}
+$$
+
+#### Exercise 39
+Calculate the following expression, which contains `n` square roots:
+
+$$
+S(n) = \sqrt{x^n + \sqrt{x^{n-1} + \cdots + \sqrt{x^2 + \sqrt{x}}}}
+$$
+
+#### Exercise 40
+Calculate the following expression, which contains `n` fraction bars:
+
+$$
+S(n) = \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{\ddots + \cfrac{1}{1 + 1}}}}
+$$
