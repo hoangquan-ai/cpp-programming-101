@@ -235,3 +235,41 @@ Calculate the following expression, which contains `n` fraction bars:
 $$
 S(n) = \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{\ddots + \cfrac{1}{1 + 1}}}}
 $$
+
+## Section 5
+
+#### Exercise 41
+Given a positive integer `n`, find the largest positive integer `k` such that `S(k) < n`, where:
+
+$$
+S(k) = 1 + 2 + 3 + \cdots + k
+$$
+
+## Section 3
+
+#### Exercise 42
+Count the number of digits of a positive integer `n`.
+
+#### Exercise 43
+Calculate the sum of the digits of a positive integer `n`.
+
+#### Exercise 44
+Calculate the product of the digits of a positive integer `n`.
+
+#### Exercise 45
+Count the number of odd digits of a positive integer `n`.
+
+#### Exercise 46
+Calculate the sum of the even digits of a positive integer `n`.
+
+#### Exercise 47
+Calculate the product of the odd digits of a positive integer `n`.
+
+#### Exercise 48
+Find the first (leftmost) digit of a positive integer `n`.
+
+#### Exercise 49
+Find the reverse of a positive integer `n`. For example, if `n = 1234`, the reverse is `4321`.
+
+#### Exercise 50
+Find the largest digit of a positive integer `n`.
