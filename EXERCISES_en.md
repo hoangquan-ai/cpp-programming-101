@@ -1644,3 +1644,404 @@ Calculate the `k`-th derivative of a polynomial.
 
 #### Exercise 451
 Evaluate a polynomial at `x = x0`.
+
+#### Exercise 452
+Define `operator+` for two polynomials.
+
+#### Exercise 453
+Define `operator-` for two polynomials.
+
+#### Exercise 454
+Define `operator*` for two polynomials.
+
+#### Exercise 455
+Define `operator/` for two polynomials.
+
+#### Exercise 456
+Find the roots of a polynomial in a given segment `[a, b]`.
+
+#### Exercise 457
+Reduce a fraction.
+
+#### Exercise 458
+Calculate the sum of two fractions.
+
+#### Exercise 459
+Calculate the difference of two fractions.
+
+#### Exercise 460
+Calculate the product of two fractions.
+
+## Section 47
+
+#### Exercise 461
+Calculate the quotient of two fractions.
+
+#### Exercise 462
+Check whether a fraction is irreducible.
+
+#### Exercise 463
+Convert two fractions to a common denominator.
+
+#### Exercise 464
+Check whether a fraction is positive.
+
+#### Exercise 465
+Check whether a fraction is negative.
+
+#### Exercise 466
+Compare two fractions. The function returns one of three values:
+
+- `-1`: the first fraction is less than the second
+- `0`: the two fractions are equal
+- `1`: the first fraction is greater than the second
+
+#### Exercise 467
+Define `operator+` for two fractions.
+
+#### Exercise 468
+Define `operator-` for two fractions.
+
+#### Exercise 469
+Define `operator*` for two fractions.
+
+#### Exercise 470
+Define `operator/` for two fractions.
+
+## Section 48
+
+#### Exercise 471
+Define `operator++` for a fraction.
+
+#### Exercise 472
+Define `operator--` for a fraction.
+
+#### Exercise 473
+Reduce a mixed number.
+
+#### Exercise 474
+Calculate the sum of two mixed numbers.
+
+#### Exercise 475
+Calculate the difference of two mixed numbers.
+
+#### Exercise 476
+Calculate the product of two mixed numbers.
+
+#### Exercise 477
+Calculate the quotient of two mixed numbers.
+
+#### Exercise 478
+Check whether a mixed number is irreducible.
+
+#### Exercise 479
+Convert two mixed numbers to a common denominator.
+
+#### Exercise 480
+Declare a data type representing a complex number and define input and output functions for it.
+
+## Section 49
+
+#### Exercise 481
+Calculate the sum of two complex numbers.
+
+#### Exercise 482
+Calculate the difference of two complex numbers.
+
+#### Exercise 483
+Calculate the product of two complex numbers.
+
+#### Exercise 484
+Calculate the quotient of two complex numbers.
+
+#### Exercise 485
+Calculate the `n`-th power of a complex number.
+
+#### Exercise 486
+Calculate the distance between two points in the `Oxy` plane.
+
+#### Exercise 487
+Calculate the distance between two points in the `Oxy` plane along the `Ox` axis.
+
+#### Exercise 488
+Calculate the distance between two points in the `Oxy` plane along the `Oy` axis.
+
+#### Exercise 489
+Find the point symmetric to a given point in the `Oxy` plane across the origin.
+
+#### Exercise 490
+Find the point symmetric to a given point in the `Oxy` plane across the x-axis.
+
+## Section 50
+
+#### Exercise 491
+Find the point symmetric to a given point in the `Oxy` plane across the y-axis.
+
+#### Exercise 492
+Find the point symmetric to a given point in the `Oxy` plane across the first bisector (`y = x`).
+
+#### Exercise 493
+Find the point symmetric to a given point in the `Oxy` plane across the second bisector (`y = -x`).
+
+#### Exercise 494
+Check whether a point is in the first quadrant.
+
+#### Exercise 495
+Check whether a point is in the second quadrant.
+
+#### Exercise 496
+Check whether a point is in the third quadrant.
+
+#### Exercise 497
+Check whether a point is in the fourth quadrant.
+
+#### Exercise 498
+Calculate the distance between two points in `Oxyz` space.
+
+#### Exercise 499
+Calculate the distance between two points in `Oxyz` space along the `Ox` axis.
+
+#### Exercise 500
+Calculate the distance between two points in `Oxyz` space along the `Oy` axis.
+
+## Section 51
+
+#### Exercise 501
+Calculate the distance between two points in `Oxyz` space along the `Oz` axis.
+
+#### Exercise 502
+Find the point symmetric to a given point in `Oxyz` space across the origin.
+
+#### Exercise 503
+Find the point symmetric to a given point in `Oxyz` space across the `Oxy` plane.
+
+#### Exercise 504
+Find the point symmetric to a given point in `Oxyz` space across the `Oxz` plane.
+
+#### Exercise 505
+Find the point symmetric to a given point in `Oxyz` space across the `Oyz` plane.
+
+#### Exercise 506
+Determine the relative position of two circles (not intersecting, tangent, intersecting).
+
+#### Exercise 507
+Check whether a point is in a circle.
+
+#### Exercise 508
+Given two circles, calculate the area of the plane covered by them.
+
+#### Exercise 509
+Declare a data type representing a sphere in `Oxyz` space and define input and output functions for it. The output format is `((x, y, z), r)`.
+
+#### Exercise 510
+Calculate the surface area of a sphere.
+
+## Section 52
+
+#### Exercise 511
+Calculate the volume of a sphere.
+
+#### Exercise 512
+Determine the relative position of two spheres (not intersecting, tangent, intersecting).
+
+#### Exercise 513
+Check whether a point is in a sphere.
+
+#### Exercise 514
+Declare a data type representing a triangle in the `Oxy` plane and define input and output functions for it. The output format is `((x1, y1); (x2, y2); (x3, y3))`.
+
+#### Exercise 515
+Check whether three vertices really form a triangle.
+
+#### Exercise 516
+Find a vertex of a triangle with the largest x-coordinate.
+
+#### Exercise 517
+Find a vertex of a triangle with the smallest y-coordinate.
+
+#### Exercise 518
+Calculate the sum of the distances from a point `P(x, y)` to the three vertices of a triangle.
+
+#### Exercise 519
+Check whether a point is in a triangle.
+
+#### Exercise 520
+Given the three vertices of a triangle, determine its type (equilateral, right, right isosceles, isosceles, scalene).
+
+## Section 53
+
+#### Exercise 521
+Check whether the year of a date is a leap year.
+
+#### Exercise 522
+Calculate the day number of a date counted from `1/1/1`.
+
+#### Exercise 523
+Find the date given the year and the day number in that year.
+
+#### Exercise 524
+Find the date given its day number counted from `1/1/1`.
+
+#### Exercise 525
+Find the date `k` days after a given date.
+
+#### Exercise 526
+Find the date `k` days before a given date.
+
+#### Exercise 527
+Calculate the distance between two dates (in days).
+
+#### Exercise 528
+Compare two dates. The function returns one of three values:
+
+- `-1`: the first date is before the second
+- `0`: the two dates are the same
+- `1`: the first date is after the second
+
+#### Exercise 529
+Find the day of the week of any date (using Zeller's formula).
+
+#### Exercise 530
+Declare a data type representing a province (`Province`), which consists of the following components:
+
+- Province id: 2-byte integer
+- Province name: string of at most 30 characters
+- Area: real number
+
+Then write input and output functions for this data type.
+
+## Section 54
+
+#### Exercise 531
+Declare a data type representing a milk box (`MilkBox`), which consists of the following components:
+
+- Brand: string of at most 20 characters
+- Weight: real number
+- Expiry date: date type
+
+Then write input and output functions for this data type.
+
+#### Exercise 532
+Declare a data type representing a movie ticket (`Ticket`), which consists of the following components:
+
+- Movie name: string of at most 20 characters
+- Price: 4-byte integer
+- Show time: time type
+- Show date: date type
+
+Then write input and output functions for this data type.
+
+#### Exercise 533
+Declare a data type representing a product (`Product`), which consists of the following components:
+
+- Product name: string of at most 20 characters
+- Price: 4-byte integer
+- Quantity in stock: 4-byte integer
+
+Then write input and output functions for this data type.
+
+#### Exercise 534
+Declare a data type representing a flight (`Flight`), which consists of the following components:
+
+- Flight id: string of at most 5 characters
+- Flight date: date type
+- Flight time: time type
+- Departure: string of at most 20 characters
+- Destination: string of at most 20 characters
+
+Then write input and output functions for this data type.
+
+#### Exercise 535
+Declare a data type representing a football player (`Player`), which consists of the following components:
+
+- Player id: string of at most 10 characters
+- Player name: string of at most 30 characters
+- Birthday: date type
+
+Then write input and output functions for this data type.
+
+#### Exercise 536
+Declare a data type representing a football team (`Team`), which consists of the following components:
+
+- Team id: string of at most 5 characters
+- Team name: string of at most 30 characters
+- List of players: one-dimensional array of players (at most 30 elements)
+
+Then write input and output functions for this data type.
+
+#### Exercise 537
+Declare a data type representing an employee (`Employee`), which consists of the following components:
+
+- Employee id: string of at most 5 characters
+- Employee name: string of at most 30 characters
+- Salary: real number
+
+Then write input and output functions for this data type.
+
+#### Exercise 538
+Declare a data type representing an exam candidate (`Candidate`), which consists of the following components:
+
+- Candidate id: string of at most 5 characters
+- Candidate name: string of at most 30 characters
+- Math score: real number
+- Physics score: real number
+- Chemistry score: real number
+- Total score: real number
+
+Then write input and output functions for this data type.
+
+#### Exercise 539
+Declare a data type representing a thesis (`Thesis`), which consists of the following components:
+
+- Thesis id: string of at most 10 characters
+- Thesis name: string of at most 100 characters
+- Student name: string of at most 30 characters
+- Instructor name: string of at most 30 characters
+- Year: 2-byte integer
+
+Then write input and output functions for this data type.
+
+#### Exercise 540
+Declare a data type representing a student (`Student`), which consists of the following components:
+
+- Student name: string of at most 30 characters
+- Math score: 2-byte integer
+- Literature score: 2-byte integer
+- Average score: real number
+
+Then write input and output functions for this data type.
+
+## Section 55
+
+#### Exercise 541
+Declare a data type representing a class (`Classroom`), which consists of the following components:
+
+- Class name: string of at most 30 characters
+- Class size: 2-byte integer
+- List of students: at most 50 students
+
+Then write input and output functions for this data type.
+
+#### Exercise 542
+Declare a data type representing a savings book (`SavingsBook`), which consists of the following components:
+
+- Book id: string of at most 5 characters
+- Savings type: string of at most 10 characters
+- Customer name: string of at most 30 characters
+- Identity number: 4-byte integer
+- Open date: date type
+- Deposit: real number
+
+Then write input and output functions for this data type.
+
+#### Exercise 543
+Declare a data type representing an agency (`Agency`), which consists of the following components:
+
+- Agency id: string of at most 5 characters
+- Agency name: string of at most 30 characters
+- Phone: 4-byte integer
+- Received date: date type
+- Address: string of at most 50 characters
+- Email: string of at most 50 characters
+
+Then write input and output functions for this data type.
