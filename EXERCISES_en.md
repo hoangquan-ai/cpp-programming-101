@@ -2045,3 +2045,201 @@ Declare a data type representing an agency (`Agency`), which consists of the fol
 - Email: string of at most 50 characters
 
 Then write input and output functions for this data type.
+
+#### Exercise 544
+Declare the data structure for a generic singly linked list. Write a function that initializes the list.
+
+#### Exercise 545
+Declare the data structure for a singly linked list of fractions. Write a function that creates a node in this list.
+
+#### Exercise 546
+Declare the data structure for a singly linked list of complex numbers. Write a function that creates a node in this list.
+
+#### Exercise 547
+Write a function that creates a node in a generic singly linked list from given data.
+
+#### Exercise 548
+Write a function that adds a node to the head of a singly linked list.
+
+#### Exercise 549
+Write a function that traverses a generic singly linked list.
+
+#### Exercise 550
+Write a function that outputs a singly linked list of fractions.
+
+## Section 56
+
+#### Exercise 551
+Write a function that inputs a generic singly linked list.
+
+#### Exercise 552
+Write a program that does the following:
+
+- Input a singly linked list of integers
+- Output the singly linked list of integers
+- Calculate the sum of the nodes in the list
+
+#### Exercise 553
+Check whether a linked list is empty.
+
+#### Exercise 554
+Add a node to the tail of a list.
+
+#### Exercise 555
+Add a node `p` after a node `q` in a list.
+
+#### Exercise 556
+Add a node `p` before a node `q` in a list.
+
+#### Exercise 557
+Remove the first node from a linked list and return it.
+
+#### Exercise 558
+Declare the data structure for a singly linked list of integers. Write a function that creates a node in this list.
+
+#### Exercise 559
+Declare the data structure for a singly linked list of real numbers. Write a function that creates a node in this list.
+
+#### Exercise 560
+Declare the data structure for a singly linked list of points in the `Oxy` plane. Write a function that creates a node in this list.
+
+## Section 57
+
+#### Exercise 561
+Declare the data structure for a singly linked list of students, where a student consists of the following components:
+
+- Name: string of at most 30 characters
+- Math score: integer
+- Literature score: integer
+- Average score: real number
+
+Then write a function that creates a node in this list.
+
+#### Exercise 562
+Declare the data structure for a singly linked list of exam candidates, where a candidate consists of the following components:
+
+- Candidate id: string of at most 5 characters
+- Name: string of at most 30 characters
+- Math score: real number
+- Physics score: real number
+- Chemistry score: real number
+- Total score: real number
+
+Then write a function that creates a node in this list.
+
+#### Exercise 563
+Declare the data structure for a singly linked list of hotel rooms (`Room`), where a room consists of the following components:
+
+- Room id: string of at most 5 characters
+- Room name: string of at most 30 characters
+- Rental price: real number
+- Number of beds: integer
+- Status: `0` free, `1` occupied
+
+Then write a function that creates a node in this list.
+
+#### Exercise 564
+Write a function that creates a node in a singly linked list of circles.
+
+#### Exercise 565
+Rewrite the `strlen` function: calculate the length of a string.
+
+#### Exercise 566
+Rewrite the `strcpy` function: copy a string to another string.
+
+#### Exercise 567
+Rewrite the `strcmp` function: compare two strings in dictionary order. The function returns one of three values:
+
+- `-1`: the first string comes before the second
+- `0`: the two strings are equal
+- `1`: the first string comes after the second
+
+#### Exercise 568
+Rewrite the `stricmp` function: compare two strings like `strcmp`, but ignore the difference between uppercase and lowercase letters.
+
+#### Exercise 569
+Rewrite the `strcat` function: append a string to the end of another string.
+
+#### Exercise 570
+Rewrite the `strlwr` function: convert all letters in a string to lowercase.
+
+## Section 58
+
+#### Exercise 571
+Rewrite the `strupr` function: convert all letters in a string to uppercase.
+
+#### Exercise 572
+Rewrite the `substr` function: get the substring of `length` characters starting at position `start`.
+
+#### Exercise 573
+Rewrite the `strstr` function: find the first position of string `t` in string `s`. If it does not exist, return `-1`.
+
+#### Exercise 574
+Rewrite the `strrev` function: reverse a string.
+
+#### Exercise 575
+Rewrite the `atoi` function: convert a string to an integer.
+
+#### Exercise 576
+Rewrite the `atof` function: convert a string to a real number.
+
+#### Exercise 577
+Rewrite the `itoa` function: convert an integer to a string (in decimal).
+
+#### Exercise 578
+Read a file and print its contents.
+
+#### Exercise 579
+Copy a file to another file.
+
+#### Exercise 580
+Convert all lowercase letters in a file to uppercase and write the result to another file.
+
+## Section 59
+
+#### Exercise 581
+Capitalize the first letter of each word in a file and write the result to another file.
+
+#### Exercise 582
+Check the status of a file (cannot open, empty, has data).
+
+#### Exercise 583
+Input an array of integers from a file. The file contains the number of elements `n`, followed by `n` integers.
+
+#### Exercise 584
+Count the letters in a file.
+
+#### Exercise 585
+Count the lines in a file.
+
+#### Exercise 586
+Count the words in a file.
+
+#### Exercise 587
+Count the occurrences of each word in a file.
+
+#### Exercise 588
+Given a file of integers, select the prime numbers and write them to another file.
+
+#### Exercise 589
+Given a file of real numbers, find the pair of numbers with the closest values.
+
+#### Exercise 590
+Find a string in a file. Print the numbers of the lines that contain it.
+
+## Section 60
+
+#### Exercise 591
+Given a file of real numbers, find the smallest positive number. If it does not exist, return `-1`.
+
+#### Exercise 592
+Given a file of real numbers, find the largest number.
+
+#### Exercise 593
+Given a file of real numbers, calculate the sum of the numbers.
+
+#### Exercise 594
+Write the first `n` prime numbers to a file.
+
+#### Exercise 595
+Input a list of students (id, name, average score), write it to a file, then read the file and output the list.
