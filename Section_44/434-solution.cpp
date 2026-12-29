@@ -1,0 +1,50 @@
+#include <iostream>
+#include <cstdint>
+
+struct Point {
+    double x;
+    double y;
+};
+
+struct Circle {
+    Point center;
+    double r;
+};
+
+void input_point(Point &p);
+void output_point(const Point &p);
+void input_circle(Circle &c);
+void output_circle(const Circle &c);
+
+int main(void){
+    Circle c;
+    input_circle(c);
+    std::cout << "Circle: ";
+    output_circle(c);
+    std::cout << std::endl;
+    return 0;
+}
+
+void input_point(Point &p){
+    std::cout << "Enter x: ";
+    std::cin >> p.x;
+    std::cout << "Enter y: ";
+    std::cin >> p.y;
+}
+
+void output_point(const Point &p){
+    std::cout << "(" << p.x << ", " << p.y << ")";
+}
+
+void input_circle(Circle &c){
+    std::cout << "Enter center:" << std::endl;
+    input_point(c.center);
+    std::cout << "Enter radius: ";
+    std::cin >> c.r;
+}
+
+void output_circle(const Circle &c){
+    std::cout << "Center ";
+    output_point(c.center);
+    std::cout << ", radius " << c.r;
+}
